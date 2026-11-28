@@ -1,6 +1,14 @@
 {
-  "updated": 1795894637601,
+  "updated": 1795895723087,
   "reviews": [
+    {
+      "name": "𝔍𝔢𝔯𝔞𝔩𝔇𝔬𝔪𝔦𝔫𝔦𝔠𝔦",
+      "avatar": "https://cdn.discordapp.com/avatars/1145215460829298828/4ffdc0758fd716d9e54d9197c79cacf6.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Saved me weeks of dev work. Custom MLOs, balanced economy, and smooth heist/job scripts all work together seamlessly with zero console errors.",
+      "ts": 1795895701612
+    },
     {
       "name": "𝕯14𝕭𝕷𝕺",
       "avatar": "https://cdn.discordapp.com/avatars/452600614111805470/2ce165868f9e91f3163702e90cbb2e37.png?size=64",
