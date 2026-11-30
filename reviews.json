@@ -1,6 +1,22 @@
 {
-  "updated": 1796029368692,
+  "updated": 1796029891470,
   "reviews": [
+    {
+      "name": "KingRadit GT",
+      "avatar": "https://cdn.discordapp.com/avatars/1573666162263199776/2baa0e9b36862a5da3b9bbe5f3faf7c6.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Saved me months of development work. Custom MLOs, balanced economy, and smooth heist/job scripts all work seamlessly together.",
+      "ts": 1796029870210
+    },
+    {
+      "name": "icielz",
+      "avatar": "https://cdn.discordapp.com/avatars/1573725365476663466/a3941c2773ee794ac0fb3758dc020574.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Fast delivery and super helpful support. Got everything running on our VPS smoothly with zero missing SQL files or console errors.",
+      "ts": 1796029034017
+    },
     {
       "name": "chie",
       "avatar": "https://cdn.discordapp.com/avatars/1573725504287146167/507b5107436aef46c10c35876da03357.png?size=64",
