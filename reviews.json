@@ -1,6 +1,22 @@
 {
-  "updated": 1796028119572,
+  "updated": 1796029368692,
   "reviews": [
+    {
+      "name": "chie",
+      "avatar": "https://cdn.discordapp.com/avatars/1573725504287146167/507b5107436aef46c10c35876da03357.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Packed with high-quality scripts, clean UI, and great gang/turf features. Best investment for launching a serious RP server.",
+      "ts": 1796028772852
+    },
+    {
+      "name": "Sunphis",
+      "avatar": "https://cdn.discordapp.com/avatars/1573734182222565429/93afb9048f554874714549a7cdadf7cc.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Replaced our old laggy server files with Diamond Edition and server stability improved immediately. Highly recommend!",
+      "ts": 1796027716356
+    },
     {
       "name": "Broshi",
       "avatar": "https://cdn.discordapp.com/avatars/1570786539124948993/8888d67c02c289343aef5989ae592e42.png?size=64",
