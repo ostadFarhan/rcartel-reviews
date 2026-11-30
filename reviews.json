@@ -1,6 +1,14 @@
 {
-  "updated": 1796070558062,
+  "updated": 1796070871962,
   "reviews": [
+    {
+      "name": "TEX1G",
+      "avatar": "https://cdn.discordapp.com/avatars/1111093303736279181/ae5b88914679f2d344b33804fbaf93fc.png?size=64",
+      "rating": 5,
+      "product": "QBCORE GOLD EDITION",
+      "text": "Amazing value for $115! The Gold Edition has all the essential jobs, custom UI, and clean scripts needed to start a high-quality RP city.",
+      "ts": 1796070849217
+    },
     {
       "name": "Nounours",
       "avatar": "https://cdn.discordapp.com/avatars/589132872909193226/d12f332a58919fb458faa2d36cbdb7b3.png?size=64",
