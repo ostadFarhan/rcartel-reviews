@@ -1,6 +1,14 @@
 {
-  "updated": 1796069386578,
+  "updated": 1796069756443,
   "reviews": [
+    {
+      "name": "Kirito",
+      "avatar": "https://cdn.discordapp.com/avatars/220195055829254145/6fee3deb9f8679fd71dbebffff8a8344.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Worth every penny of the $150! Packed with premium MLOs, balanced economy, and smooth heist scripts that work right out of the box.",
+      "ts": 1796069735089
+    },
     {
       "name": "D-Nice",
       "avatar": "https://cdn.discordapp.com/avatars/1520508828893052928/95ffab153d1cfc04093127f2ee0cb716.png?size=64",
