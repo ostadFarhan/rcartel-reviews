@@ -1,6 +1,14 @@
 {
-  "updated": 1796155298053,
+  "updated": 1796155820725,
   "reviews": [
+    {
+      "name": "Albert",
+      "avatar": "https://cdn.discordapp.com/avatars/1573807375561916476/9aaf4344faf56e09890d951e8bb7fe3f.png?size=64",
+      "rating": 5,
+      "product": "QBCORE GOLD EDITION",
+      "text": "Super smooth performance and very easy to customize. No messy dependencies or broken files—booted up cleanly on the first try.",
+      "ts": 1796155796994
+    },
     {
       "name": "Evilll Cat",
       "avatar": "https://cdn.discordapp.com/avatars/1573751733178339468/6410c86456a5513a6a481c9bb97df889.png?size=64",
