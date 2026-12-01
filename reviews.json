@@ -1,6 +1,14 @@
 {
-  "updated": 1796158221144,
+  "updated": 1796158583244,
   "reviews": [
+    {
+      "name": "margosha",
+      "avatar": "https://cdn.discordapp.com/avatars/1573808346354683931/bf60d13adb3d8d279876a88b06ac56e4.png?size=64",
+      "rating": 5,
+      "product": "QBCORE GOLD EDITION",
+      "text": "10/10 experience with QBCORE GOLD EDITION. Everything in the resources folder is neatly organized and ready for production.",
+      "ts": 1796158561553
+    },
     {
       "name": "Nish",
       "avatar": "https://cdn.discordapp.com/avatars/1573807657817743380/6aa17efa568d7149be4c904d1a19d754.png?size=64",
