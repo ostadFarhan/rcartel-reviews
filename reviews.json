@@ -1,6 +1,14 @@
 {
-  "updated": 1796157597872,
+  "updated": 1796158221144,
   "reviews": [
+    {
+      "name": "Nish",
+      "avatar": "https://cdn.discordapp.com/avatars/1573807657817743380/6aa17efa568d7149be4c904d1a19d754.png?size=64",
+      "rating": 5,
+      "product": "QBCORE GOLD EDITION",
+      "text": "Well-optimized scripts and clean inventory system. Runs at a very low resmon even with 70+ players online.",
+      "ts": 1796158199841
+    },
     {
       "name": "zuya",
       "avatar": "https://cdn.discordapp.com/avatars/1573807735106183179/4b9417e1d9ecf3ce4d271d942555bb89.png?size=64",
