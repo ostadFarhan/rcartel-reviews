@@ -1,6 +1,14 @@
 {
-  "updated": 1796070871962,
+  "updated": 1796111300821,
   "reviews": [
+    {
+      "name": "TEED",
+      "avatar": "https://cdn.discordapp.com/avatars/1156659993928540250/a_5af6b4a9e6122baa3238339b49d33f81.gif?size=64",
+      "rating": 5,
+      "product": "QBCORE GOLD EDITION",
+      "text": "Super smooth performance and very easy to customize. No messy dependencies or broken files—worked seamlessly on the first boot.",
+      "ts": 1796111280601
+    },
     {
       "name": "TEX1G",
       "avatar": "https://cdn.discordapp.com/avatars/1111093303736279181/ae5b88914679f2d344b33804fbaf93fc.png?size=64",
