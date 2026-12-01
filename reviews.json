@@ -1,6 +1,14 @@
 {
-  "updated": 1796112217182,
+  "updated": 1796113327630,
   "reviews": [
+    {
+      "name": "TROKA",
+      "avatar": "https://cdn.discordapp.com/avatars/462040050352390157/5ba94f1223c7ae794daf4a3557ba55d7.png?size=64",
+      "rating": 5,
+      "product": "QBCORE VIP EDITION",
+      "text": "Best budget QBCore server pack under $100! Clean codebase, zero lag, and super easy to add extra scripts on top.",
+      "ts": 1796113307412
+    },
     {
       "name": "The Producer A1Sparkz",
       "avatar": "https://cdn.discordapp.com/avatars/1199494498774945796/513ded39e0f31f97c62078ea9ccb3a1b.png?size=64",
