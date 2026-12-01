@@ -1,6 +1,14 @@
 {
-  "updated": 1796116148458,
+  "updated": 1796155298053,
   "reviews": [
+    {
+      "name": "Evilll Cat",
+      "avatar": "https://cdn.discordapp.com/avatars/1573751733178339468/6410c86456a5513a6a481c9bb97df889.png?size=64",
+      "rating": 5,
+      "product": "QBCORE GOLD EDITION",
+      "text": "Amazing value for $115! The Gold Edition has all the essential jobs, custom UI, and clean scripts needed to run a smooth RP server.",
+      "ts": 1796155274261
+    },
     {
       "name": "v8 & cho Kemal",
       "avatar": "https://cdn.discordapp.com/avatars/1381252400135802890/ec58ed79d8863976e2c8a30c0cd1e0c7.png?size=64",
