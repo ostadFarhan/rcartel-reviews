@@ -1,6 +1,14 @@
 {
-  "updated": 1796201090115,
+  "updated": 1796231179361,
   "reviews": [
+    {
+      "name": "𝓚𝓸𝓱𝓵 !!",
+      "avatar": "https://cdn.discordapp.com/avatars/1573809300713906176/ea9b9a67ba50a923bdc2055d995a4da0.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Worth every single dollar of the $150! Saved me months of dev work and runs rock solid with 100+ players online.",
+      "ts": 1796230941942
+    },
     {
       "name": "BIMBO",
       "avatar": "https://cdn.discordapp.com/avatars/1573808800509460511/bc069416446a80fc7efa017dfcbe1165.png?size=64",
@@ -114,7 +122,7 @@
       "ts": 1796116127767
     },
     {
-      "name": "TROKA",
+      "name": "t",
       "avatar": "https://cdn.discordapp.com/avatars/462040050352390157/5ba94f1223c7ae794daf4a3557ba55d7.png?size=64",
       "rating": 5,
       "product": "QBCORE VIP EDITION",
