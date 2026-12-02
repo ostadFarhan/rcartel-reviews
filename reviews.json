@@ -1,6 +1,14 @@
 {
-  "updated": 1796161037186,
+  "updated": 1796197864649,
   "reviews": [
+    {
+      "name": "Varian 🇵🇸",
+      "avatar": "https://cdn.discordapp.com/avatars/1573808414495346854/58c648eb1afeffe566fb2a965c520512.png?size=64",
+      "rating": 5,
+      "product": "QBCORE VIP EDITION",
+      "text": "Replaced our old broken server files with VIP Edition and the difference in server FPS and stability is night and day.",
+      "ts": 1796197843864
+    },
     {
       "name": "D (uc Thuan)",
       "avatar": "https://cdn.discordapp.com/avatars/1573809150050177065/93a612686ee1f41bdad66569c98198b2.png?size=64",
