@@ -1,6 +1,22 @@
 {
-  "updated": 1796314830585,
+  "updated": 1796314981584,
   "reviews": [
+    {
+      "name": "꧁Maapaa꧂",
+      "avatar": "https://cdn.discordapp.com/avatars/547119843007266816/7d2ecee126a915f8b39199ad8532fde8.png?size=64",
+      "rating": 5,
+      "product": "QBCORE VIP EDITION",
+      "text": "Best budget QBCore server base under $100! Clean files, smooth FPS, and super easy to add extra scripts without breaking anything.",
+      "ts": 1796314959577
+    },
+    {
+      "name": "｢ 𝙕𝙀𝙐𝙎 ｣",
+      "avatar": "https://cdn.discordapp.com/avatars/989958624338145290/a_bce5b1f067f31b46e4b90d6094c01c7f.gif?size=64",
+      "rating": 5,
+      "product": "QBCORE VIP EDITION",
+      "text": "VIP Edition exceeded my expectations for $99. Booted up cleanly on the first try with zero missing SQL files or errors.",
+      "ts": 1796314646089
+    },
     {
       "name": "𝒜𝒷𝓊 𝒶𝓁 3𝓏",
       "avatar": "https://cdn.discordapp.com/avatars/1435613945195921508/23d61db478ec5479c8be4e703f2c010b.png?size=64",
