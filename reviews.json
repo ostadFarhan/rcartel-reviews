@@ -1,6 +1,14 @@
 {
-  "updated": 1796329509415,
+  "updated": 1796329674666,
   "reviews": [
+    {
+      "name": "autophagy",
+      "avatar": "https://cdn.discordapp.com/avatars/1570827475099852900/59d6f85e00662319741eec242b7fd50c.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Worth every penny of the $150! Tested with 100+ players during our launch weekend and server stability stayed rock solid.",
+      "ts": 1796329653963
+    },
     {
       "name": "Rude",
       "avatar": "https://cdn.discordapp.com/avatars/1570801392216571954/af7e077066b525fc597f3cbb7d831652.png?size=64",
