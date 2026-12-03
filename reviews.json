@@ -1,6 +1,14 @@
 {
-  "updated": 1796323714426,
+  "updated": 1796328979451,
   "reviews": [
+    {
+      "name": "asmoothcriminal",
+      "avatar": "https://cdn.discordapp.com/avatars/1570791582230388786/ada39e234433511e224dbf06cb0cdcae.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Hands down the most complete QBCore server base out there. Pre-configured, optimized, and runs at a low resmon with zero console errors.",
+      "ts": 1796328958631
+    },
     {
       "name": "Zuwop",
       "avatar": "https://cdn.discordapp.com/avatars/1054217291555946568/cd970cb894065090797c19ffdab9d70b.png?size=64",
