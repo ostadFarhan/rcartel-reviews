@@ -1,6 +1,14 @@
 {
-  "updated": 1796328979451,
+  "updated": 1796329509415,
   "reviews": [
+    {
+      "name": "Rude",
+      "avatar": "https://cdn.discordapp.com/avatars/1570801392216571954/af7e077066b525fc597f3cbb7d831652.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Saved me months of dev work. Custom MLOs, balanced economy, and smooth heist scripts all work together seamlessly right out of the box.",
+      "ts": 1796329487198
+    },
     {
       "name": "asmoothcriminal",
       "avatar": "https://cdn.discordapp.com/avatars/1570791582230388786/ada39e234433511e224dbf06cb0cdcae.png?size=64",
