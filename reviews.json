@@ -1,6 +1,14 @@
 {
-  "updated": 1796415035723,
+  "updated": 1796415368141,
   "reviews": [
+    {
+      "name": "Cihuyy ˙𐃷˙",
+      "avatar": "https://cdn.discordapp.com/avatars/1573726224549810369/b140e05141876edf6ba5e8b1c1fa49de.png?size=64",
+      "rating": 5,
+      "product": "VALOM ARENA",
+      "text": "Clean UI, fast weapon switching, and solid anti-cheat integration. Got our arena server live the same day with zero errors.",
+      "ts": 1796415345635
+    },
     {
       "name": "Aleka",
       "avatar": "https://cdn.discordapp.com/avatars/1573726551856390326/98099373df5ac65283e28ebed972d9d3.png?size=64",
