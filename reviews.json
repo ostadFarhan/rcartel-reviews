@@ -1,6 +1,14 @@
 {
-  "updated": 1796418062711,
+  "updated": 1796418352867,
   "reviews": [
+    {
+      "name": "fawdot",
+      "avatar": "https://cdn.discordapp.com/avatars/1573467002314686475/c734c455126d51d4e1e917a570d05d10.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Tested it with 90+ players during our launch weekend and the server stayed smooth with zero lag spikes. Very well optimized build.",
+      "ts": 1796418328917
+    },
     {
       "name": "aeki",
       "avatar": "https://cdn.discordapp.com/avatars/1573467008417398815/165f8d328a137781b2a6e786e92df679.png?size=64",
