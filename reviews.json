@@ -1,6 +1,14 @@
 {
-  "updated": 1796401705295,
+  "updated": 1796415035723,
   "reviews": [
+    {
+      "name": "Aleka",
+      "avatar": "https://cdn.discordapp.com/avatars/1573726551856390326/98099373df5ac65283e28ebed972d9d3.png?size=64",
+      "rating": 5,
+      "product": "VALOM ARENA",
+      "text": "The 1v1, 2v2, and 5v5 matchmaking lobbies work smoothly out of the box. Players love the ranked leaderboard and responsive HUD.",
+      "ts": 1796415012787
+    },
     {
       "name": "Luse",
       "avatar": "https://cdn.discordapp.com/avatars/1573726454221504643/d09123d4e76bfa4e0810534d1d50e04a.png?size=64",
