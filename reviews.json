@@ -1,6 +1,22 @@
 {
-  "updated": 1796401660773,
+  "updated": 1796401705295,
   "reviews": [
+    {
+      "name": "Luse",
+      "avatar": "https://cdn.discordapp.com/avatars/1573726454221504643/d09123d4e76bfa4e0810534d1d50e04a.png?size=64",
+      "rating": 5,
+      "product": "VALOM ARENA",
+      "text": "Hands down the best FiveM PvP and Arena server base right now. Hit registration feels super crisp and custom maps run with zero FPS drops.",
+      "ts": 1796401681627
+    },
+    {
+      "name": "Cobey-Kun",
+      "avatar": "https://cdn.discordapp.com/avatars/1573726618290229329/c90dea1333b2e21ef22714c09d38e2b1.png?size=64",
+      "rating": 5,
+      "product": "FIVEM CAR PACK",
+      "text": "Best optimized FiveM car bundle I have bought. Server resmon barely moved even with 30+ custom vehicles spawned at once.",
+      "ts": 1796401182807
+    },
     {
       "name": "y2p",
       "avatar": "https://cdn.discordapp.com/avatars/1573726624954982471/aea7b39f98af1b6145a436ae7249b654.png?size=64",
