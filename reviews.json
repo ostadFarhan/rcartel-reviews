@@ -1,6 +1,14 @@
 {
-  "updated": 1796416103463,
+  "updated": 1796416514736,
   "reviews": [
+    {
+      "name": "Appendex",
+      "avatar": "https://cdn.discordapp.com/avatars/1573467392540151929/6912959ce392c78c825cfe4fcbb8dba0.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Super clean server pack! Setup was straightforward and support helped me get everything live on my VPS in less than an hour.",
+      "ts": 1796416493501
+    },
     {
       "name": "guest minh",
       "avatar": "https://cdn.discordapp.com/avatars/1573466933141962923/98fd9ebbe10eb3f66c990681f85c3389.png?size=64",
