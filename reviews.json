@@ -1,6 +1,14 @@
 {
-  "updated": 1796419006763,
+  "updated": 1796465310578,
   "reviews": [
+    {
+      "name": "<3",
+      "avatar": "https://cdn.discordapp.com/avatars/1573455226403291187/1c5f1a9ca03e0b99b1070025070920e9.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Was skeptical about buying a pre-made QBCore base, but Diamond Edition exceeded my expectations. Clean codebase and zero broken scripts.",
+      "ts": 1796465290019
+    },
     {
       "name": "ÉoM1GSX⚡",
       "avatar": "https://cdn.discordapp.com/avatars/1573455001613770854/2e3cf222ea6115c5561542e2564eba1c.png?size=64",
