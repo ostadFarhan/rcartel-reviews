@@ -1,6 +1,22 @@
 {
-  "updated": 1796581308017,
+  "updated": 1796593980208,
   "reviews": [
+    {
+      "name": "F.",
+      "avatar": "https://cdn.discordapp.com/avatars/1573675461102280775/01f2bd72b4d213c7e2c9947ca78b5db6.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Was skeptical about buying a pre-made QBCore base, but Diamond Edition exceeded my expectations. Clean codebase and zero broken scripts.",
+      "ts": 1796589274821
+    },
+    {
+      "name": "𝓼𝓱𝓸𝓻𝓽1𝓴 💞",
+      "avatar": "https://cdn.discordapp.com/avatars/1573673703537905664/36defbece991dbaa0cfe90ad39dc5734.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "10/10 experience. From the inventory system to police/EMS MDT and custom housing, everything feels polished and ready for a serious RP server.",
+      "ts": 1796589115469
+    },
     {
       "name": "𝓼𝓱𝓸𝓻𝓽1𝓴 💞",
       "avatar": "https://cdn.discordapp.com/avatars/1573673703537905664/36defbece991dbaa0cfe90ad39dc5734.png?size=64",
@@ -595,7 +611,7 @@
     },
     {
       "name": "TEED",
-      "avatar": "https://cdn.discordapp.com/avatars/1156659993928540250/a_5af6b4a9e6122baa3238339b49d33f81.gif?size=64",
+      "avatar": "https://cdn.discordapp.com/avatars/1156659993928540250/56cfac4b0172a5213f60673cfa4598b5.png?size=64",
       "rating": 5,
       "product": "QBCORE GOLD EDITION",
       "text": "Super smooth performance and very easy to customize. No messy dependencies or broken files—worked seamlessly on the first boot.",
