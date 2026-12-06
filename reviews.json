@@ -1,6 +1,14 @@
 {
-  "updated": 1796569731016,
+  "updated": 1796570672283,
   "reviews": [
+    {
+      "name": "--*",
+      "avatar": "https://cdn.discordapp.com/avatars/1573679134595620886/aa1c538af7b663fafe1d808ba477cbeb.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Super clean server pack! Setup was straightforward and support helped me get everything live on my VPS in less than an hour.",
+      "ts": 1796570652276
+    },
     {
       "name": "bilish ⋆｡°",
       "avatar": "https://cdn.discordapp.com/avatars/1573679651665092717/f94c33e842d0142553261b956481cfa7.png?size=64",
