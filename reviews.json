@@ -1,6 +1,14 @@
 {
-  "updated": 1796569659669,
+  "updated": 1796569731016,
   "reviews": [
+    {
+      "name": "bilish ⋆｡°",
+      "avatar": "https://cdn.discordapp.com/avatars/1573679651665092717/f94c33e842d0142553261b956481cfa7.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Saved me months of development time. The scripts, custom MLOs, and job systems in Diamond Edition work together seamlessly right out of the box.",
+      "ts": 1796569710300
+    },
     {
       "name": "Ahdan Joestar",
       "avatar": "https://cdn.discordapp.com/avatars/1573679816098717767/693eac3986b69df56ef5ce597cd6508b.png?size=64",
