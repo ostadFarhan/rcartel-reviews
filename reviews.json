@@ -1,6 +1,30 @@
 {
-  "updated": 1796556308900,
+  "updated": 1796556409483,
   "reviews": [
+    {
+      "name": "Alfish🐟 [comms open]",
+      "avatar": "https://cdn.discordapp.com/avatars/1573808264850706466/37190dbe51c790c3714c7ac2f097a93c.png?size=64",
+      "rating": 5,
+      "product": "QBCORE GOLD EDITION",
+      "text": "Great middle-tier package! Our players love the police/EMS systems, custom housing, and clean inventory. Definitely recommend Gold Edition.",
+      "ts": 1796556386721
+    },
+    {
+      "name": "Albert",
+      "avatar": "https://cdn.discordapp.com/avatars/1573807375561916476/9aaf4344faf56e09890d951e8bb7fe3f.png?size=64",
+      "rating": 5,
+      "product": "QBCORE GOLD EDITION",
+      "text": "Super smooth performance and very easy to customize. No messy dependencies or broken files—booted up cleanly on the first try.",
+      "ts": 1796555966753
+    },
+    {
+      "name": "Albert",
+      "avatar": "https://cdn.discordapp.com/avatars/1573807375561916476/9aaf4344faf56e09890d951e8bb7fe3f.png?size=64",
+      "rating": 5,
+      "product": "QBCORE GOLD EDITION",
+      "text": "Amazing value for $115! Gold Edition includes all the essential jobs, modern UI, and clean scripts needed to run a smooth RP server.",
+      "ts": 1796555666516
+    },
     {
       "name": "navin",
       "avatar": "https://cdn.discordapp.com/avatars/1573750662284713987/901944cc3dcb2999745dd948fe206835.png?size=64",
