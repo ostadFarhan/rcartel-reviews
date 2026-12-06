@@ -1,6 +1,14 @@
 {
-  "updated": 1796502987625,
+  "updated": 1796545850599,
   "reviews": [
+    {
+      "name": "КАБАН",
+      "avatar": "https://cdn.discordapp.com/avatars/1573750539412574291/6387b044fa6b22886d2a7b75f9ce635a.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Hands down the best all-in-one QBCore server base. Everything is pre-configured, optimized, and runs at a low resmon with zero console errors.",
+      "ts": 1796543920882
+    },
     {
       "name": "NxMovement",
       "avatar": "https://cdn.discordapp.com/avatars/530657078554001409/70cdddc2c05a8f4fd1bb1139a937d98a.png?size=64",
