@@ -1,6 +1,14 @@
 {
-  "updated": 1796593980208,
+  "updated": 1796594730100,
   "reviews": [
+    {
+      "name": "Innocent",
+      "avatar": "https://cdn.discordapp.com/avatars/1573676146753671268/6f5ed06eb6fdb67efd0d5b9121952f44.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Great variety of legal and illegal jobs, heist scripts, and custom vehicles. My players are loving the new city vibe!",
+      "ts": 1796593432966
+    },
     {
       "name": "F.",
       "avatar": "https://cdn.discordapp.com/avatars/1573675461102280775/01f2bd72b4d213c7e2c9947ca78b5db6.png?size=64",
@@ -650,7 +658,7 @@
       "ts": 1796069735089
     },
     {
-      "name": "D-Nice",
+      "name": "Que",
       "avatar": "https://cdn.discordapp.com/avatars/1520508828893052928/95ffab153d1cfc04093127f2ee0cb716.png?size=64",
       "rating": 5,
       "product": "QBCORE DIAMOND EDITION",
