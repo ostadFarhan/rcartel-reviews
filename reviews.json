@@ -1,6 +1,14 @@
 {
-  "updated": 1796547579593,
+  "updated": 1796547656997,
   "reviews": [
+    {
+      "name": "navin",
+      "avatar": "https://cdn.discordapp.com/avatars/1573750662284713987/901944cc3dcb2999745dd948fe206835.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Tested Diamond Edition with 90+ players during launch weekend and server stability stayed rock solid. Best choice for a serious RP community.",
+      "ts": 1796547636874
+    },
     {
       "name": "mefi",
       "avatar": "https://cdn.discordapp.com/avatars/1573751108680028335/75cfeb1eeff5bba674a42f3f6b793fe9.png?size=64",
