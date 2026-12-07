@@ -1,6 +1,14 @@
 {
-  "updated": 1796681111231,
+  "updated": 1796684676445,
   "reviews": [
+    {
+      "name": "alie ⋆",
+      "avatar": "https://cdn.discordapp.com/avatars/1575935557010202685/8e65fa45c2f33f8e4656792639286406.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "You get way more polished features here than buying scripts and MLOs separately. Setup on my VPS took less than an hour.",
+      "ts": 1796684656081
+    },
     {
       "name": "oscargembel",
       "avatar": "https://cdn.discordapp.com/avatars/1575926459225219222/a3c36fddc6d89ef7041409d157d42b2f.png?size=64",
