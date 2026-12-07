@@ -1,6 +1,14 @@
 {
-  "updated": 1796676939502,
+  "updated": 1796677570302,
   "reviews": [
+    {
+      "name": "Kaiky",
+      "avatar": "https://cdn.discordapp.com/avatars/1575935353435721820/678596abe80a728197b971ee1d5995d2.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Saved me months of development time. Custom MLOs, balanced economy, and smooth heist scripts all work together seamlessly right out of the box.",
+      "ts": 1796677548705
+    },
     {
       "name": "Du父uN",
       "avatar": "https://cdn.discordapp.com/avatars/1575934744863055985/0ad216c277897c43c4c883540d26da68.png?size=64",
