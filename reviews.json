@@ -1,6 +1,14 @@
 {
-  "updated": 1796594730100,
+  "updated": 1796627297126,
   "reviews": [
+    {
+      "name": "Davi",
+      "avatar": "https://cdn.discordapp.com/avatars/1573678129233530972/51761c24a762479d4cb148d2bacb0dc1.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Honestly worth every penny of the $150. The economy is well-balanced, and the custom UI looks clean and modern without hurting player FPS.",
+      "ts": 1796594208812
+    },
     {
       "name": "Innocent",
       "avatar": "https://cdn.discordapp.com/avatars/1573676146753671268/6f5ed06eb6fdb67efd0d5b9121952f44.png?size=64",
@@ -1211,7 +1219,7 @@
     },
     {
       "name": "HKM",
-      "avatar": "https://cdn.discordapp.com/avatars/348812453754306560/e4940860119b3e6a1a2f6229a33c8b42.png?size=64",
+      "avatar": "https://cdn.discordapp.com/avatars/348812453754306560/00996d3e592d6e03d223f98eae64af7d.png?size=64",
       "rating": 5,
       "product": "FIVEM CLOTHING PACK",
       "text": "Honestly, the fabric quality is surprisingly good for the price. It’s perfect for rough daily use. All the colors in the pack look nice, and none of them bled or faded after the first wash.",
