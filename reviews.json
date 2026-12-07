@@ -1,6 +1,14 @@
 {
-  "updated": 1796677570302,
+  "updated": 1796678196701,
   "reviews": [
+    {
+      "name": "'Lerona Markov",
+      "avatar": "https://cdn.discordapp.com/avatars/1575926839984005165/601f6c8b524f14d8c8a1a34e76a70509.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Worth every penny of the $150! Tested with 100+ players during our launch weekend and server stability stayed rock solid.",
+      "ts": 1796678176123
+    },
     {
       "name": "Kaiky",
       "avatar": "https://cdn.discordapp.com/avatars/1575935353435721820/678596abe80a728197b971ee1d5995d2.png?size=64",
