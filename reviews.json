@@ -1,6 +1,14 @@
 {
-  "updated": 1796715478873,
+  "updated": 1796724266771,
   "reviews": [
+    {
+      "name": "Jack",
+      "avatar": "https://cdn.discordapp.com/avatars/1575935934141169734/4aa8a74bbe795dc697d4dad6ad95a080.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Fast delivery and top-tier customer service. Had a small config question during setup and got a clear answer within minutes.",
+      "ts": 1796724245352
+    },
     {
       "name": "Ciat",
       "avatar": "https://cdn.discordapp.com/avatars/1575936311238463749/113b5afe2bb7dd37546619755173a9d9.png?size=64",
