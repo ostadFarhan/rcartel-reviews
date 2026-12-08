@@ -1,6 +1,14 @@
 {
-  "updated": 1796761590710,
+  "updated": 1796761596624,
   "reviews": [
+    {
+      "name": "avacato",
+      "avatar": "https://cdn.discordapp.com/avatars/1575926613533532220/59024fc1fb7968667e654776e17e304f.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "The custom MLO interiors and optimized scripts give our server a unique, premium feel right from day one.",
+      "ts": 1796761535213
+    },
     {
       "name": "Victor",
       "avatar": "https://cdn.discordapp.com/avatars/1575929895723208827/0f3bb6e17bac210d6dd60c245341a2a0.png?size=64",
