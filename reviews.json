@@ -1,6 +1,14 @@
 {
-  "updated": 1796750371913,
+  "updated": 1796761590710,
   "reviews": [
+    {
+      "name": "Victor",
+      "avatar": "https://cdn.discordapp.com/avatars/1575929895723208827/0f3bb6e17bac210d6dd60c245341a2a0.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "No messy dependencies or random console warnings—booted up cleanly on the very first start. Highly recommended!",
+      "ts": 1796761528855
+    },
     {
       "name": "asit.",
       "avatar": "https://cdn.discordapp.com/avatars/1575936460643901606/cb809baf2b1ba149702db9ae40c14b57.png?size=64",
