@@ -1,6 +1,14 @@
 {
-  "updated": 1796724266771,
+  "updated": 1796724999272,
   "reviews": [
+    {
+      "name": "avacato",
+      "avatar": "https://cdn.discordapp.com/avatars/1575926613533532220/59024fc1fb7968667e654776e17e304f.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Best all-in-one FiveM QBCore package right now. Super easy to customize and add extra resources on top without breaking anything.",
+      "ts": 1796724979821
+    },
     {
       "name": "Jack",
       "avatar": "https://cdn.discordapp.com/avatars/1575935934141169734/4aa8a74bbe795dc697d4dad6ad95a080.png?size=64",
