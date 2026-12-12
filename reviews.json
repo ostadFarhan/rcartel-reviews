@@ -1,6 +1,22 @@
 {
-  "updated": 1797066235059,
+  "updated": 1797085810339,
   "reviews": [
+    {
+      "name": "Noir",
+      "avatar": "https://cdn.discordapp.com/avatars/1575941550314233976/a454e1803f7d6a05c0d18e810bae8974.png?size=64",
+      "rating": 5,
+      "product": "QBCORE GOLD EDITION",
+      "text": "Clean UI, smooth job progressions, and zero lag spikes. Honestly feels like a much more expensive server pack.",
+      "ts": 1797085789969
+    },
+    {
+      "name": "snow",
+      "avatar": "https://cdn.discordapp.com/avatars/1575930095284129793/5177bef2468ea010b986fbadf0f434c2.png?size=64",
+      "rating": 5,
+      "product": "QBCORE GOLD EDITION",
+      "text": "Replaced our buggy old server files with Gold Edition and player retention shot up immediately. Smooth and reliable!",
+      "ts": 1797065018096
+    },
     {
       "name": "-xGhost_",
       "avatar": "https://cdn.discordapp.com/avatars/1575941940111876147/bc97fdd35fdbe4f5525ae6d5642f7fb2.png?size=64",
