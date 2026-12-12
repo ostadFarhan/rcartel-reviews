@@ -1,6 +1,14 @@
 {
-  "updated": 1797085810339,
+  "updated": 1797087752730,
   "reviews": [
+    {
+      "name": "-xGhost_",
+      "avatar": "https://cdn.discordapp.com/avatars/1575941940111876147/bc97fdd35fdbe4f5525ae6d5642f7fb2.png?size=64",
+      "rating": 5,
+      "product": "QBCORE GOLD EDITION",
+      "text": "Zero missing SQL tables and super clean server console. Easily the best mid-budget QBCore base available right now.",
+      "ts": 1797087732261
+    },
     {
       "name": "Noir",
       "avatar": "https://cdn.discordapp.com/avatars/1575941550314233976/a454e1803f7d6a05c0d18e810bae8974.png?size=64",
