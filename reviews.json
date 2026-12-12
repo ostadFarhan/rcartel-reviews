@@ -1,6 +1,22 @@
 {
-  "updated": 1797066231493,
+  "updated": 1797066235059,
   "reviews": [
+    {
+      "name": "-xGhost_",
+      "avatar": "https://cdn.discordapp.com/avatars/1575941940111876147/bc97fdd35fdbe4f5525ae6d5642f7fb2.png?size=64",
+      "rating": 5,
+      "product": "QBCORE GOLD EDITION",
+      "text": "Zero missing SQL tables and super clean server console. Easily the best mid-budget QBCore base available right now.",
+      "ts": 1797064988417
+    },
+    {
+      "name": ".Szejker",
+      "avatar": "https://cdn.discordapp.com/avatars/1575942060127551488/e452f7976023f816d6efe811b8013a2a.png?size=64",
+      "rating": 5,
+      "product": "QBCORE GOLD EDITION",
+      "text": "Very happy with this purchase! Economy is well-tuned out of the box and players love the custom activities.",
+      "ts": 1797064985092
+    },
     {
       "name": "aCeeLeo",
       "avatar": "https://cdn.discordapp.com/avatars/1575938766957322243/e7325de404ec1b907072fd5babf6832d.png?size=64",
