@@ -1,6 +1,14 @@
 {
-  "updated": 1797333182770,
+  "updated": 1797353809132,
   "reviews": [
+    {
+      "name": "𝐤𝟏𝐭𝐭𝟎𝐮𝐟",
+      "avatar": "https://cdn.discordapp.com/avatars/1578537263233630351/34b68b40e4f49e4f604113c27cf22aa6.png?size=64",
+      "rating": 5,
+      "product": "QBCORE GOLD EDITION",
+      "text": "Well-optimized scripts and clean inventory system. Runs at a very low resmon even with 75+ players online.",
+      "ts": 1797353458960
+    },
     {
       "name": "arty",
       "avatar": "https://cdn.discordapp.com/avatars/1578538676126884012/1c1e0ef69033e61f590ae475ae5c7859.png?size=64",
@@ -1530,7 +1538,7 @@
       "ts": 1795894616814
     },
     {
-      "name": "𝒆𝒍𝒅𝒐𝒘𝒂𝒚",
+      "name": "!eldoway",
       "avatar": "https://cdn.discordapp.com/avatars/561617957944295428/2eb9d6abfdc7d2fb186e7af402a7a03f.png?size=64",
       "rating": 5,
       "product": "FIVEM CLOTHING PACK",
@@ -1955,7 +1963,7 @@
     },
     {
       "name": "Yuuko22",
-      "avatar": "https://cdn.discordapp.com/avatars/762216332049252362/eaee380461db20a0a457c0f6d2c0db06.png?size=64",
+      "avatar": "https://cdn.discordapp.com/avatars/762216332049252362/92b25a21695ef7c0c37d646078620980.png?size=64",
       "rating": 5,
       "product": "FIVEM CLOTHING PACK",
       "text": "One of the best clothing packs I've tried so far. Plenty of options for both male and female characters.",
@@ -2034,7 +2042,7 @@
       "ts": 1795375096440
     },
     {
-      "name": "𝒆𝒍𝒅𝒐𝒘𝒂𝒚",
+      "name": "!eldoway",
       "avatar": "https://cdn.discordapp.com/avatars/561617957944295428/2eb9d6abfdc7d2fb186e7af402a7a03f.png?size=64",
       "rating": 5,
       "product": "QBCORE DIAMOND EDITION",
