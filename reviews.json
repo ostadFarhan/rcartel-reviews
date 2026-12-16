@@ -1,6 +1,14 @@
 {
-  "updated": 1797452782745,
+  "updated": 1797453235402,
   "reviews": [
+    {
+      "name": "!joec132",
+      "avatar": "https://cdn.discordapp.com/avatars/1578550041197420776/2661d90626e2450bc75409695e891724.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Everything is neatly organized in the resources folder, making it super easy to manage. No messy dependencies or missing SQL files.",
+      "ts": 1797453216124
+    },
     {
       "name": "GalactusgamerFortniteHD",
       "avatar": "https://cdn.discordapp.com/avatars/1578550047711428751/1b5415f426fbc6a44a8b3718b53c9d97.png?size=64",
