@@ -1,6 +1,14 @@
 {
-  "updated": 1797578354062,
+  "updated": 1797594483153,
   "reviews": [
+    {
+      "name": "Na2s",
+      "avatar": "https://cdn.discordapp.com/embed/avatars/3.png",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Saved me months of development time. Setup was fast and support helped me get the server live on my VPS in no time.",
+      "ts": 1797583191898
+    },
     {
       "name": "madhz",
       "avatar": "https://cdn.discordapp.com/avatars/751260013091094648/d1b29c2df68c6a92729f587409394f76.png?size=64",
@@ -2859,7 +2867,7 @@
     },
     {
       "name": "swingmenn1",
-      "avatar": "https://cdn.discordapp.com/avatars/408709489160880129/a_4331b8e76e050f3cd0201f834f5953d0.gif?size=64",
+      "avatar": "https://cdn.discordapp.com/avatars/408709489160880129/4331b8e76e050f3cd0201f834f5953d0.png?size=64",
       "rating": 5,
       "product": "FIVEM CLOTHING PACK",
       "text": "Love the variety of clothes included in this pack. Makes character customization much better",
