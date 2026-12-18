@@ -1,6 +1,14 @@
 {
-  "updated": 1797605104313,
+  "updated": 1797611317451,
   "reviews": [
+    {
+      "name": "Kuro, gei no kuro neko",
+      "avatar": "https://cdn.discordapp.com/avatars/1578480558172807234/3f267de2180aab905f4feec0b3a8e3af.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Saved me months of dev work. Tested with 90+ players during launch weekend and server stability stayed rock solid.",
+      "ts": 1797611288971
+    },
     {
       "name": "6",
       "avatar": "https://cdn.discordapp.com/avatars/1578480654340063366/299b5e218a0a13dbfe265c43fb85ffbd.png?size=64",
