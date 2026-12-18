@@ -1,6 +1,14 @@
 {
-  "updated": 1797631148077,
+  "updated": 1797631690073,
   "reviews": [
+    {
+      "name": "bisoul",
+      "avatar": "https://cdn.discordapp.com/avatars/1578491215886688409/5e09ef16d1bee546640ab20abd0f6572.png?size=64",
+      "rating": 5,
+      "product": "QBCORE DIAMOND EDITION",
+      "text": "Super clean codebase with neatly organized resources and zero broken dependencies. Players immediately noticed the smoother FPS.",
+      "ts": 1797631670417
+    },
     {
       "name": ">⩊<.ᐟ Miki",
       "avatar": "https://cdn.discordapp.com/avatars/1578478750402744343/9e0f0f9c84e57ed21738e4f0fd4ae576.png?size=64",
