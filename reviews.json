@@ -1,6 +1,14 @@
 {
-  "updated": 1797611317451,
+  "updated": 1797612935407,
   "reviews": [
+    {
+      "name": "chonk",
+      "avatar": "https://cdn.discordapp.com/avatars/1578491412436091080/404f97e66176bc22e9312067d4861646.png?size=64",
+      "rating": 5,
+      "product": "QBCORE GOLD EDITION",
+      "text": "Super smooth performance and very easy to customize. No messy dependencies or broken files—worked cleanly on the first try.",
+      "ts": 1797612915110
+    },
     {
       "name": "Kuro, gei no kuro neko",
       "avatar": "https://cdn.discordapp.com/avatars/1578480558172807234/3f267de2180aab905f4feec0b3a8e3af.png?size=64",
