@@ -1,6 +1,14 @@
 {
-  "updated": 1797703774297,
+  "updated": 1797707475638,
   "reviews": [
+    {
+      "name": "Chu",
+      "avatar": "https://cdn.discordapp.com/avatars/1578542113946206350/578662bbfd4f0fbb23b8353e4df3a6b8.png?size=64",
+      "rating": 5,
+      "product": "VI EDITION",
+      "text": "Worth every single dollar of the $299! Everything is pre-configured, optimized, and boots cleanly with zero console errors or missing SQL files.",
+      "ts": 1797707455355
+    },
     {
       "name": "Renzcowogt",
       "avatar": "https://cdn.discordapp.com/avatars/1578542858691022943/3cccbb43eabbdfa0c3206db27bd54840.png?size=64",
