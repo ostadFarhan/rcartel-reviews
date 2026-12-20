@@ -1,6 +1,14 @@
 {
-  "updated": 1797717325168,
+  "updated": 1797751760975,
   "reviews": [
+    {
+      "name": "Jack",
+      "avatar": "https://cdn.discordapp.com/avatars/1578542273539346543/0a0e2fac46b51e76923876c39b9402fc.png?size=64",
+      "rating": 5,
+      "product": "VI EDITION",
+      "text": "10/10 build and top-notch support. From the custom UI and economy to massive map overhauls, VI EDITION delivers the best RP experience on the market.",
+      "ts": 1797751741786
+    },
     {
       "name": "mxrningstqr",
       "avatar": "https://cdn.discordapp.com/avatars/1578541757627371550/2907acf11aa52e5347dfe87713c1c494.png?size=64",
