@@ -1,6 +1,14 @@
 {
-  "updated": 1797859854754,
+  "updated": 1797865553968,
   "reviews": [
+    {
+      "name": "Zhisui",
+      "avatar": "https://cdn.discordapp.com/avatars/1578547530499625051/5a36bf187b2278525011a2fa4bd70441.png?size=64",
+      "rating": 5,
+      "product": "VI EDITION",
+      "text": "Fast delivery and top-tier support. Replaced our old framework with VI EDITION and retention jumped immediately.",
+      "ts": 1797865531233
+    },
     {
       "name": "R☯SA",
       "avatar": "https://cdn.discordapp.com/avatars/1578547992628039822/50caf669575a032a7c5c9ac7802949d0.png?size=64",
