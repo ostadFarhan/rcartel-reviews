@@ -1,6 +1,14 @@
 {
-  "updated": 1797801649504,
+  "updated": 1797859854754,
   "reviews": [
+    {
+      "name": "R☯SA",
+      "avatar": "https://cdn.discordapp.com/avatars/1578547992628039822/50caf669575a032a7c5c9ac7802949d0.png?size=64",
+      "rating": 5,
+      "product": "VI EDITION",
+      "text": "Unbelievable value for a full-scale build. Clean codebase, zero broken dependencies, and smooth performance even during peak hours.",
+      "ts": 1797859835251
+    },
     {
       "name": "GalactusgamerFortniteHD",
       "avatar": "https://cdn.discordapp.com/avatars/1578550047711428751/1b5415f426fbc6a44a8b3718b53c9d97.png?size=64",
