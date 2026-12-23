@@ -1,6 +1,14 @@
 {
-  "updated": 1798013049182,
+  "updated": 1798013481498,
   "reviews": [
+    {
+      "name": "XL",
+      "avatar": "https://cdn.discordapp.com/avatars/1578479673145299117/8888d67c02c289343aef5989ae592e42.png?size=64",
+      "rating": 5,
+      "product": "VI EDITION",
+      "text": "Fast delivery and top-notch support. Setup was straightforward and every script works together seamlessly out of the box.",
+      "ts": 1798013461184
+    },
     {
       "name": "Human2.0",
       "avatar": "https://cdn.discordapp.com/avatars/1578480231034130632/d434a9933d15b9b28a591e7c1c35f366.png?size=64",
