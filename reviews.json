@@ -1,6 +1,14 @@
 {
-  "updated": 1798120294485,
+  "updated": 1798121768057,
   "reviews": [
+    {
+      "name": "ArdAzh",
+      "avatar": "https://cdn.discordapp.com/avatars/1578480842248945766/fd368138e55681c9a630f8851676b635.png?size=64",
+      "rating": 5,
+      "product": "VI EDITION",
+      "text": "Zero broken dependencies or messy console warnings from the first start. Everything in the build feels polished and production-ready.",
+      "ts": 1798121736299
+    },
     {
       "name": "d",
       "avatar": "https://cdn.discordapp.com/avatars/1578480509347037367/58f37f4030ddfba59a7e62b248b9aef6.png?size=64",
