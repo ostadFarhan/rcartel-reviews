@@ -1,6 +1,14 @@
 {
-  "updated": 1798101873542,
+  "updated": 1798110428905,
   "reviews": [
+    {
+      "name": "d",
+      "avatar": "https://cdn.discordapp.com/avatars/1578480509347037367/58f37f4030ddfba59a7e62b248b9aef6.png?size=64",
+      "rating": 5,
+      "product": "VI EDITION",
+      "text": "Our players could not stop exploring during launch weekend. Smooth FPS, clean menus, and rock-solid stability under heavy load.",
+      "ts": 1798110408777
+    },
     {
       "name": "Cùi bắp tiên sinh",
       "avatar": "https://cdn.discordapp.com/avatars/1578481613338189854/ec0be0402a27205dc481ebf9e7e482d6.png?size=64",
